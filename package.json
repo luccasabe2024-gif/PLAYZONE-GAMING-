@@ -15,5 +15,9 @@
     "@vitejs/plugin-react": "latest",
     "typescript": "latest",
     "lucide-react": "latest"
+  },
+  "devDependencies": {
+    "@types/react": "latest",
+    "@types/react-dom": "latest"
   }
 }
