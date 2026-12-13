@@ -6,7 +6,7 @@ const games:Game[]=[
 {id:2,name:"Shadow Protocol",genre:"Ação",premium:true,image:"https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1000&q=85",description:"Uma missão intensa em um mundo de operações secretas."},
 {id:3,name:"Wild Frontier",genre:"Sobrevivência",premium:false,image:"https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1000&q=85",description:"Explore territórios selvagens e descubra novos desafios."},
 {id:4,name:"Dark Descent",genre:"Terror",premium:true,image:"https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1000&q=85",description:"Entre em um lugar misterioso e enfrente seus medos."},
-{id:5,name:"Kingdoms Rise",genre:"Estratégia",premium:false,image:"https://images.unsplash.com/photo-1461896836934- values?auto=format&fit=crop&w=1000&q=85",description:"Construa seu império e planeje cada movimento."},
+{id:5,name:"Kingdoms Rise",genre:"Estratégia",premium:false,image:"https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1000&q=85",description:"Construa seu império e planeje cada movimento."},
 {id:6,name:"Beyond Worlds",genre:"Aventura",premium:true,image:"https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=85",description:"Uma jornada por paisagens extraordinárias."}
 ];
 const genres=["Todos","Ação","Aventura","Corrida","Terror","Sobrevivência","Estratégia"];
